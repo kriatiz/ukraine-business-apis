@@ -44,7 +44,7 @@
 Кожен приклад самодостатній: один файл, ключі зі змінних оточення, без фреймворків.
 
 ```bash
-git clone https://github.com/Gunner91/ukraine-business-apis.git
+git clone https://github.com/kriatiz/ukraine-business-apis.git
 cd ukraine-business-apis
 
 # Python 3.10+

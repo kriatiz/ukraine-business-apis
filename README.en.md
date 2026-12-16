@@ -26,7 +26,7 @@ Fees change. The "Price" column was checked on 2026-12-16 on the official pricin
 ## Quick start
 
 ```bash
-git clone https://github.com/Gunner91/ukraine-business-apis.git
+git clone https://github.com/kriatiz/ukraine-business-apis.git
 cd ukraine-business-apis
 python3 -m pip install requests
 export MONO_ACQ_TOKEN=...   # test token from api.monobank.ua
